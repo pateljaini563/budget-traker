@@ -1,1 +1,1 @@
-# budget-traker
+# budget-tracker
